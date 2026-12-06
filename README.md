@@ -3,7 +3,7 @@
 <h3>🚀 New Release — <a href="https://github.com/zgcagi/ZGCM-1.5">ZGCM-1.5-27B</a> is Out!</h3>
 
 <p>
-Explore <a href="https://github.com/zgcagi/ZGCM-1.5">ZGCM-1.5-27B</a>, a fully open <b>27B multimodal agentic model</b> with <b>256K context</b> and Environment–Task RSI — outperforming <b>Ornith-1.5-122B</b> and <b>Nex-N2.5-397B</b>, exceeding <b>GLM-5.2</b> on most benchmarks (competitive on held-out OOD), with <b>3.23× faster FP8 SFT</b> and <b>3.16× faster MXFP4 serving</b>.
+Explore <a href="https://github.com/zgcagi/ZGCM-1.5">ZGCM-1.5-27B</a>, <b> a fully open </b> 27B multimodal agentic model with 256K context and Environment–Task RSI — outperforming <b>Ornith-1.5-122B</b> and <b>Nex-N2.5-397B</b>, exceeding <b>GLM-5.2</b> on most benchmarks (competitive on held-out OOD), with <b>3.23× faster FP8 SFT</b> and <b>3.16× faster MXFP4 serving</b>.
 </p>
 
 <p>
