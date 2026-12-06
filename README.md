@@ -145,8 +145,8 @@ at full size. If the code has expired, open an Issue and ask the maintainers for
 the latest one.
 
 <p align="center">
-  <a href="assets/zgcm-1-wechat-group-4.jpg">
-    <img src="assets/zgcm-1-wechat-group-4.jpg" width="360" alt="ZGCM-1 WeChat Group 4 QR code">
+  <a href="assets/zgcm-1-wechat-group-5.jpg">
+    <img src="assets/zgcm-1-wechat-group-5.jpg" width="360" alt="ZGCM-1 WeChat Group 5 QR code">
   </a>
 </p>
 
