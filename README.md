@@ -1,22 +1,22 @@
 <div align="center">
-  <h3>🚀 New Release — <a href="https://github.com/zgcagi/ZGCM-1.5">ZGCM-1.5-27B</a> is Out!</h3>
-  <p>
-    Explore <a href="https://github.com/zgcagi/ZGCM-1.5"><b>ZGCM-1.5-27B</b></a>, a fully open <b>27B multimodal agentic model</b> studying benchmark-guided post-training<br>
-    with <b>256K context</b>, Environment–Task RSI, <b>3.23× faster FP8 SFT</b>, and <b>3.16× faster MXFP4 serving</b>.
-  </p>
-  <p>
-    <a href="https://github.com/zgcagi/ZGCM-1.5"><img src="assets/icons/github.svg" width="16" height="16" alt=""> <b>GitHub Repo</b></a>
-    &nbsp;·&nbsp;
-    <a href="https://zgcagi.github.io/ZGCM-1.5/">🌐 <b>Project Page</b></a>
-    &nbsp;·&nbsp;
-    <a href="https://github.com/zgcagi/ZGCM-1.5/blob/main/docs/ZGCM-1.5_Technical_Report.pdf">📄 <b>Tech Report</b></a>
-    &nbsp;·&nbsp;
-    <a href="https://huggingface.co/zgcagi/ZGCM-1.5-27B"><img src="assets/icons/huggingface.svg" width="16" height="16" alt=""> <b>Model</b></a>
-    &nbsp;·&nbsp;
-    <a href="https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"><img src="assets/icons/huggingface.svg" width="16" height="16" alt=""> <b>Data</b></a>
-  </p>
+
+<h3>🚀 New Release — <a href="https://github.com/zgcagi/ZGCM-1.5">ZGCM-1.5-27B</a> is Out!</h3>
+
+<p>
+Explore <a href="https://github.com/zgcagi/ZGCM-1.5">ZGCM-1.5-27B</a>, a fully open <b>27B multimodal agentic model</b> with <b>256K context</b> and Environment–Task RSI — outperforming <b>Ornith-1.5-122B</b> and <b>Nex-N2.5-397B</b>, exceeding <b>GLM-5.2</b> on most benchmarks (competitive on held-out OOD), with <b>3.23× faster FP8 SFT</b> and <b>3.16× faster MXFP4 serving</b>.
+</p>
+
+<p>
+  <a href="https://github.com/zgcagi/ZGCM-1.5"><b>GitHub Repo</b></a> &nbsp;·&nbsp;
+  <a href="https://zgcagi.github.io/ZGCM-1.5/"><b>🌐 Project Page</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/zgcagi/ZGCM-1.5/blob/main/docs/ZGCM-1.5_Technical_Report.pdf"><b>📄 Tech Report</b></a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/zgcagi/ZGCM-1.5-27B"><b>🤗 Model</b></a> &nbsp;·&nbsp;
+  <a href="https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"><b>🤗 Data</b></a>
+</p>
+
 </div>
-<hr>
+
+---
 
 <div align="center">
 <img src="assets/zgcm1-logo.png" width="480" alt="ZGCM-1">
