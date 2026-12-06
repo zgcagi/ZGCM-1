@@ -26,6 +26,8 @@
 Zhongguancun Academy · Zhongguancun Institute of Artificial Intelligence
 
 <p align="center">
+  <a href="#wechat-community"><img src="assets/icons/wechat.svg" width="18" height="18" alt=""> <b>WeChat Community</b></a>
+  &nbsp;·&nbsp;
   <a href="https://arxiv.org/abs/2609.13356">📄 Tech Report</a>
   &nbsp;·&nbsp;
   <a href="https://huggingface.co/zgcagi/ZGCM-1-7B"><img src="assets/icons/huggingface.svg" width="18" height="18" alt=""> Model</a>
@@ -41,8 +43,6 @@ Zhongguancun Academy · Zhongguancun Institute of Artificial Intelligence
   <a href="https://github.com/zgcagi/ACE">🎯 ACE</a>
   &nbsp;·&nbsp;
   <a href="#getting-started"><img src="assets/icons/github.svg" width="18" height="18" alt=""> Training Code</a>
-  &nbsp;·&nbsp;
-  <a href="#wechat-community">💬 WeChat Community</a>
 </p>
 
 </div>
@@ -55,6 +55,15 @@ The project brings together an efficient hybrid-attention architecture, FP8 trai
 
 ![ZGCM-1 overview: benchmark performance and key technical components](assets/zgcm-1-overview.png)
 
+## WeChat Community
+
+Scan the QR code to join the ZGCM-1 community group. Click the image to open it at full size. If the code has expired, open an Issue and ask the maintainers for the latest one.
+
+<p align="center">
+  <a href="assets/zgcm-1-wechat-group-5.jpg">
+    <img src="assets/zgcm-1-wechat-group-5.jpg" width="360" alt="ZGCM-1 WeChat Group 5 QR code">
+  </a>
+</p>
 
 ## Highlights
 
@@ -137,18 +146,6 @@ Choose the workflow you want to reproduce and follow its setup instructions. Eac
 | [`rl/`](rl/) | Reinforcement learning | [`rl/README.md`](rl/README.md) |
 
 Enter the relevant directory and follow its README to prepare the environment, data, tokenizer, and checkpoints, then launch the workflow with the provided configuration.
-
-## WeChat Community
-
-Scan the QR code to join the ZGCM-1 community group. Click the image to open it
-at full size. If the code has expired, open an Issue and ask the maintainers for
-the latest one.
-
-<p align="center">
-  <a href="assets/zgcm-1-wechat-group-5.jpg">
-    <img src="assets/zgcm-1-wechat-group-5.jpg" width="360" alt="ZGCM-1 WeChat Group 5 QR code">
-  </a>
-</p>
 
 ## License
 
