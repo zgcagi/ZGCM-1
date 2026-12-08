@@ -9,7 +9,7 @@ Explore <a href="https://github.com/zgcagi/ZGCM-1.5">ZGCM-1.5-27B</a>, <b> a ful
 <p>
   <a href="https://github.com/zgcagi/ZGCM-1.5"><b>GitHub Repo</b></a> &nbsp;·&nbsp;
   <a href="https://zgcagi.github.io/ZGCM-1.5/"><b>🌐 Project Page</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/zgcagi/ZGCM-1.5/blob/main/docs/ZGCM-1.5_Technical_Report.pdf"><b>📄 Tech Report</b></a> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.09708"><b>📄 Tech Report</b></a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/zgcagi/ZGCM-1.5-27B"><b>🤗 Model</b></a> &nbsp;·&nbsp;
   <a href="https://huggingface.co/datasets/zgcagi/ZGCM-1.5-Data"><b>🤗 Data</b></a>
 </p>
